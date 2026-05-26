@@ -1,0 +1,25 @@
+enabled: true
+
+site:
+  site_title: "Taxi & Mietwagen Gatz – Ihr zuverlässiges Taxi in Overath"
+  site_description: "Familiengeführtes Taxiunternehmen aus Overath seit 2002. Taxi, Mietwagen, Krankentransporte, Schülerfahrten, Flughafenfahrten – 24/7 für Sie da!!!"
+  keywords: "Taxi Overath, Mietwagen Overath, Taxi Bergisch Gladbach, Krankentransport Rhein-Berg, Flughafenfahrt Köln/Bonn, Taxi Rösrath, Taxiunternehmen Overath, Personenbeförderung"
+
+contact:
+  company: "Taxi & Mietwagen Gatz"
+  phone: "02206 123456"
+  phone_display: "02206 123456"
+  email: "info@taxi-gatz.de"
+  whatsapp: "492206123456"
+  address: "Kleinhurden 3, 51491 Overath"
+  street: "Kleinhurden 3"
+  city: "51491 Overath"
+  hours: "24 Stunden, 7 Tage die Woche"
+  facebook: "https://www.facebook.com/taxigatz"
+  instagram: "https://www.instagram.com/taxigatz"
+  google_place_id: ""
+  show_facebook: true
+  show_instagram: true
+  show_whatsapp: true
+
+

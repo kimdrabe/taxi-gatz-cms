@@ -1,0 +1,5 @@
+enabled: true
+mailer:
+  engine: sendmail
+  sendmail:
+    bin: '/usr/sbin/sendmail -bs'

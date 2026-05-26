@@ -1,0 +1,122 @@
+{% set site = config["themes"]["taxi-gatz"]["site"] ?? {} %}
+{% set contact = config["themes"]["taxi-gatz"]["contact"] ?? {} %}
+{% set phone_clean = contact.phone|replace({' ': '', '0': '+49'}) %}
+{% if contact.phone and contact.phone|slice(0,1) == '0' %}
+  {% set phone_clean = '+49' ~ contact.phone|replace({' ': ''})|slice(1) %}
+{% endif %}
+{% if base_url != '' %}{% set base_prefix = base_url %}{% else %}{% set base_prefix = '' %}{% endif %}
+{% set page_title = page.title %}
+{% set site_title = site.site_title ?: 'Taxi & Mietwagen Gatz' %}
+{% set site_description = site.site_description ?: '' %}
+{% set og_title = page_title ~ ' | Taxi & Mietwagen Gatz' %}
+{% set og_desc = page.header.description ?: site_description %}
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ og_desc|e('html') }}">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#111111">
+  <meta name="keywords" content="{{ site.keywords|e('html') }}">
+  <link rel="canonical" href="{{ page.url(true) }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ og_title|e('html') }}">
+  <meta property="og:description" content="{{ og_desc|e('html') }}">
+  <meta property="og:url" content="{{ page.url(true) }}">
+  <meta property="og:site_name" content="Taxi & Mietwagen Gatz">
+  <meta property="og:locale" content="de_DE">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ og_title|e('html') }}">
+  <meta name="twitter:description" content="{{ og_desc|e('html') }}">
+  <meta property="og:image" content="{{ url('theme://images/favicon.svg', true) }}">
+  <meta name="twitter:image" content="{{ url('theme://images/favicon.svg', true) }}">
+
+  <meta name="geo.region" content="DE-NW">
+  <meta name="geo.placename" content="Overath">
+  <meta name="geo.position" content="50.9327;7.2829">
+  <meta name="ICBM" content="50.9327, 7.2829">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "{{ contact.company|e('html') }}",
+    "image": "{{ url('theme://images/favicon.svg', true) }}",
+    "url": "{{ base_url ? base_url : '/' }}",
+    "telephone": "{{ phone_clean }}",
+    "email": "{{ contact.email }}",
+    "description": "{{ site_description|e('html') }}",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{{ contact.street|e('html') }}",
+      "addressLocality": "{{ contact.city|split(' ')|last|e('html') }}",
+      "postalCode": "{{ contact.city|split(' ')|first }}",
+      "addressCountry": "DE"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 50.9327, "longitude": 7.2829 },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00", "closes": "23:59"
+    },
+    "foundingDate": "2002",
+    "numberOfEmployees": 8,
+    "areaServed": [
+      {"@type":"City","name":"Overath"},{"@type":"City","name":"Rösrath"},
+      {"@type":"City","name":"Lohmar"},{"@type":"City","name":"Much"},
+      {"@type":"City","name":"Engelskirchen"},{"@type":"City","name":"Lindlar"},
+      {"@type":"City","name":"Köln"},{"@type":"City","name":"Bergisch Gladbach"},
+      {"@type":"City","name":"Gummersbach"}
+    ],
+    "priceRange": "€€",
+    "sameAs": ["{{ contact.facebook }}","{{ contact.instagram }}"]
+  }
+  </script>
+
+  <title>{{ og_title }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url('theme://images/favicon.svg') }}">
+  <link rel="apple-touch-icon" href="{{ url('theme://images/favicon.svg') }}">
+  <link rel="sitemap" type="application/xml" href="{{ base_url }}sitemap.xml">
+  <link rel="stylesheet" href="{{ url('theme://css/critical.css') }}">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            taxi: { yellow: '#FFC107', 'yellow-dark': '#E5A800', black: '#111111', 'black-light': '#1A1A1A', 'gray-900': '#1F1F1F', 'gray-800': '#2A2A2A', 'gray-700': '#3A3A3A', 'gray-600': '#6B6B6B', 'gray-400': '#9CA3AF', 'gray-200': '#E5E7EB', 'gray-100': '#F3F4F6', white: '#FFFFFF' }
+          },
+          fontFamily: { display: ['"DM Serif Display"', 'Georgia', 'serif'], sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'] },
+          animation: { 'fade-in': 'fadeIn 0.6s ease-out forwards', 'slide-up': 'slideUp 0.6s ease-out forwards', 'slide-up-sm': 'slideUpSm 0.5s ease-out forwards', 'pulse-soft': 'pulseSoft 2s ease-in-out infinite' },
+          keyframes: {
+            fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+            slideUp: { '0%': { opacity: '0', transform: 'translateY(30px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            slideUpSm: { '0%': { opacity: '0', transform: 'translateY(15px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            pulseSoft: { '0%, 100%': { transform: 'scale(1)' }, '50%': { transform: 'scale(1.03)' } }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hidden { display: none; }
+    .hover-taxi-yellow:hover { color: #FFC107 !important; }
+    @media (min-width: 768px) { .md\:hidden { display: none; } }
+  </style>
+</head>
+<body class="overflow-x-hidden" style="font-family: 'Inter', system-ui, -apple-system, sans-serif; color: #111; background: #fff; margin: 0;">
+  {% include 'partials/header.html.twig' %}
+  <main>
+    {% for module in page.collection() %}
+      {{ module.content|raw }}
+    {% endfor %}
+  </main>
+  {% include 'partials/footer.html.twig' %}
+  {% include 'partials/cookie-banner.html.twig' %}
+</body>
+</html>

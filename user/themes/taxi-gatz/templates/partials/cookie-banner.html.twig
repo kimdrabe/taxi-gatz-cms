@@ -1,0 +1,38 @@
+{% if base_url != '' %}{% set base_prefix = base_url %}{% else %}{% set base_prefix = '' %}{% endif %}
+
+<div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-50" style="background: rgba(17,17,17,0.95); backdrop-filter: blur(8px); border-top: 1px solid rgba(255,255,255,0.1); transform: translateY(100%); transition: transform 0.5s ease-out;">
+  <div class="container-narrow" style="padding-top: 1.5rem; padding-bottom: 1.5rem;">
+    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+      <div style="flex: 1;">
+        <p style="font-size: 0.875rem; color: #E5E7EB; margin: 0;">
+          Diese Website verwendet Cookies, um Ihnen die bestmögliche Erfahrung zu bieten.
+          <a href="{{ base_prefix }}/datenschutz" style="color: #FFC107; text-decoration: underline;">Mehr erfahren</a>
+        </p>
+      </div>
+      <div class="flex gap-3 flex-shrink-0">
+        <button id="cookie-decline" style="padding: 0.625rem 1.25rem; font-size: 0.875rem; font-weight: 500; color: #D1D5DB; background: none; border: 1px solid rgba(255,255,255,0.1); border-radius: 0.75rem; cursor: pointer;">Ablehnen</button>
+        <button id="cookie-accept" style="padding: 0.625rem 1.25rem; font-size: 0.875rem; font-weight: 700; color: #111; background: #FFC107; border: none; border-radius: 0.75rem; cursor: pointer;">Akzeptieren</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var banner = document.getElementById('cookie-banner');
+    if (banner) {
+      var hasConsent = localStorage.getItem('cookie-consent');
+      if (!hasConsent) {
+        requestAnimationFrame(function() { banner.style.transform = 'translateY(0)'; });
+      }
+      document.getElementById('cookie-accept')?.addEventListener('click', function() {
+        localStorage.setItem('cookie-consent', 'accepted');
+        banner.style.transform = 'translateY(100%)';
+      });
+      document.getElementById('cookie-decline')?.addEventListener('click', function() {
+        localStorage.setItem('cookie-consent', 'declined');
+        banner.style.transform = 'translateY(100%)';
+      });
+    }
+  })();
+</script>

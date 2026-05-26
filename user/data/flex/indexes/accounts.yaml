@@ -1,0 +1,14 @@
+version: '1.2'
+timestamp: 1779789523
+count: 2
+index:
+  admin:
+    storage_key: admin
+    storage_timestamp: 1779787916
+    key: admin
+    email: admin@taxi-gatz.de
+  admin2:
+    storage_key: admin2
+    storage_timestamp: 1779787920
+    key: admin2
+    email: admin2@taxi-gatz.de

@@ -1,0 +1,29 @@
+title: Karriere
+form:
+  fields:
+    header.heading:
+      type: text
+      label: Überschrift
+      size: large
+    header.subtitle:
+      type: textarea
+      label: Untertitel
+      size: large
+    header.job_title:
+      type: text
+      label: Stellenbezeichnung
+      size: large
+    header.benefits:
+      type: array
+      label: Benefits
+      value_only: true
+      placeholder_value: 'Benefit'
+    header.requirements:
+      type: array
+      label: Anforderungen
+      value_only: true
+      placeholder_value: 'Anforderung'
+    content:
+      type: textarea
+      label: Text
+      size: large

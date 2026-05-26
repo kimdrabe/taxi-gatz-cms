@@ -1,0 +1,17 @@
+# Grav
+/cache/*
+/logs/*
+/tmp/*
+/assets/*
+/images/*
+/backup/*
+!.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*

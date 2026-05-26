@@ -1,0 +1,14 @@
+home:
+  alias: '/home'
+  hide_in_urls: true
+
+pages:
+  theme: taxi-gatz
+
+languages:
+  supported: [de]
+  default_lang: de
+  include_default_lang: false
+
+timezone: Europe/Berlin
+default_locale: de

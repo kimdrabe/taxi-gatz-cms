@@ -1,0 +1,27 @@
+title: Über uns
+form:
+  fields:
+    header.heading:
+      type: text
+      label: Überschrift
+      size: large
+    header.tags:
+      type: array
+      label: Tags
+      value_only: true
+      placeholder_value: 'Tag'
+    header.milestones:
+      type: list
+      label: Meilensteine
+      fields:
+        .year:
+          type: text
+          label: Jahr
+          size: small
+        .text:
+          type: text
+          label: Beschreibung
+    content:
+      type: textarea
+      label: Text
+      size: large

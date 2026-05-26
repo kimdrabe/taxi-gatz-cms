@@ -1,0 +1,29 @@
+title: Leistungen
+form:
+  fields:
+    header.services:
+      type: list
+      label: Leistungen
+      fields:
+        .title:
+          type: text
+          label: Titel
+        .description:
+          type: textarea
+          label: Beschreibung
+          size: large
+        .icon:
+          type: select
+          label: Icon
+          default: '🚕'
+          options:
+            '🚕': '🚕 Taxi'
+            '🚙': '🚙 Mietwagen'
+            '🏥': '🏥 Krankentransport'
+            '🎒': '🎒 Schülerfahrt'
+            '🧸': '🧸 KiTa-Fahrt'
+            '✈️': '✈️ Flughafen'
+            '🚄': '🚄 Bahnhof/Zug'
+            '📦': '📦 Kurier/Paket'
+            '🛣️': '🛣️ Fernfahrt'
+            '❤️': '❤️ Gesundheit/Dialyse'

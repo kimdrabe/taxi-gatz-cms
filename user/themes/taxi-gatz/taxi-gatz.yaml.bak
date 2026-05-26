@@ -1,0 +1,75 @@
+enabled: true
+
+site:
+  site_title: "Taxi & Mietwagen Gatz – Ihr zuverlässiges Taxi in Overath"
+  site_description: "Familiengeführtes Taxiunternehmen aus Overath seit 2002. Taxi, Mietwagen, Krankentransporte, Schülerfahrten, Flughafenfahrten – 24/7 für Sie da!!!"
+  keywords: "Taxi Overath, Mietwagen Overath, Taxi Bergisch Gladbach, Krankentransport Rhein-Berg, Flughafenfahrt Köln/Bonn, Taxi Rösrath, Taxiunternehmen Overath, Personenbeförderung"
+
+contact:
+  company: "Taxi & Mietwagen Gatz"
+  phone: "02206 123456"
+  phone_display: "02206 123456"
+  email: "info@taxi-gatz.de"
+  whatsapp: "492206123456"
+  address: "Kleinhurden 3, 51491 Overath"
+  street: "Kleinhurden 3"
+  city: "51491 Overath"
+  hours: "24 Stunden, 7 Tage die Woche"
+  facebook: "https://www.facebook.com/taxigatz"
+  instagram: "https://www.instagram.com/taxigatz"
+  google_place_id: ""
+  show_facebook: true
+  show_instagram: true
+  show_whatsapp: true
+
+services:
+  - title: "Taxi"
+    description: "Schnell und sicher ans Ziel – innerorts, umliegende Orte und auf Wunsch auch in die umliegenden Städte."
+    icon: "🚕"
+  - title: "Mietwagen"
+    description: "Komfortable Fahrten auf Vorbestellung. Ideal für Geschäftstermine, private Erledigungen oder besondere Anlässe."
+    icon: "🚙"
+  - title: "Krankentransporte"
+    description: "Einfühlsame und zuverlässige Beförderung zu Arztterminen, Therapien oder Krankenhausaufenthalten. Inklusive Begleitperson."
+    icon: "🏥"
+  - title: "Schülerfahrten"
+    description: "Verlässliche Beförderung von Kindern zur Schule, zur KiTa oder zu Freizeitaktivitäten."
+    icon: "🎒"
+  - title: "KiTa-Fahrten"
+    description: "Bringen und Abholen Ihrer Kleinsten zur Kindertagesstätte – pünktlich und sicher."
+    icon: "🧸"
+  - title: "Flughafenfahrten"
+    description: "Stressfreie Fahrt zu den Flughäfen Köln/Bonn, Düsseldorf oder Frankfurt. Inklusive Gepäckhilfe."
+    icon: "✈️"
+  - title: "Bahnhofsfahrten"
+    description: "Pünktlicher Transfer zum Bahnhof – ob für den Berufsverkehr oder die Reise."
+    icon: "🚄"
+  - title: "Kurierfahrten"
+    description: "Schnelle Zustellung von Dokumenten, Paketen oder Ersatzteilen im Stadt- und Regionalverkehr."
+    icon: "📦"
+  - title: "Fernfahrten"
+    description: "Auch für längere Strecken sind wir Ihr zuverlässiger Partner. Sicher und komfortabel durch ganz Deutschland."
+    icon: "🛣️"
+  - title: "Dialysefahrten"
+    description: "Regelmäßige und verlässliche Fahrten zu Ihren Dialyse-Terminen – immer zur richtigen Zeit am richtigen Ort."
+    icon: "❤️"
+
+reviews:
+  - name: "Michael S."
+    text: "Immer pünktlich, immer freundlich. Ich nutze Taxi Gatz regelmäßig für meine Fahrten zur Arbeit – absolute Empfehlung!"
+    rating: 5
+  - name: "Petra K."
+    text: "Habe den Service für den Flughafentransfer gebucht. Pünktlich um 4 Uhr morgens vor der Tür. Sehr zuverlässig!"
+    rating: 5
+  - name: "Familie Wagner"
+    text: "Die Kinder lieben die Fahrten zur Schule mit Taxi Gatz. Immer sicher und die Fahrer sind super freundlich."
+    rating: 5
+  - name: "Dr. Heinrich B."
+    text: "Als Patient mit regelmäßigen Dialysefahrten bin ich auf Verlässlichkeit angewiesen. Taxi Gatz enttäuscht nie."
+    rating: 5
+  - name: "Anna-Lena M."
+    text: "Habe kurzfristig ein Taxi gebraucht – innerhalb von 10 Minuten war der Fahrer da. Schnell und unkompliziert."
+    rating: 5
+  - name: "Thomas R."
+    text: "Professioneller Mietwagen-Service für Geschäftstermine. Saubere Fahrzeuge, faire Preise, immer pünktlich."
+    rating: 5

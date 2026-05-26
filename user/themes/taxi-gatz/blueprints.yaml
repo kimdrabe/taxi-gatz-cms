@@ -1,0 +1,128 @@
+name: Taxi Gatz
+version: 1.0.0
+description: Custom Theme für Taxi & Mietwagen Gatz
+icon: taxi
+author:
+  name: Taxi Gatz
+license: MIT
+
+form:
+  validation: loose
+  fields:
+
+    site.site_title:
+      type: text
+      size: large
+      label: Seitentitel
+      help: Erscheint als Titel in den Google-Suchergebnissen
+      placeholder: 'Taxi & Mietwagen Gatz – Ihr zuverlässiges Taxi in Overath'
+
+    site.site_description:
+      type: textarea
+      size: large
+      label: Meta-Beschreibung
+      help: Die Kurzbeschreibung für Google-Suchergebnisse
+      placeholder: 'Familiengeführtes Taxiunternehmen aus Overath seit 2002.'
+
+    site.keywords:
+      type: text
+      size: large
+      label: SEO-Keywords
+      placeholder: 'Taxi Overath, Mietwagen Overath, ...'
+
+    site.og_image:
+      type: text
+      size: large
+      label: OG-Bild-URL
+      help: 'Bild für Social-Sharing (Facebook, WhatsApp), z.B. /uploads/og-image.jpg'
+
+    contact.company:
+      type: text
+      size: medium
+      label: Firmenname
+      placeholder: 'Taxi & Mietwagen Gatz'
+
+    contact.phone:
+      type: text
+      size: medium
+      label: Telefon
+      placeholder: '02206 123456'
+
+    contact.email:
+      type: email
+      size: medium
+      label: E-Mail
+      placeholder: 'info@taxi-gatz.de'
+
+    contact.whatsapp:
+      type: text
+      size: medium
+      label: WhatsApp-Nummer
+      placeholder: '492206123456'
+
+    contact.address:
+      type: text
+      size: large
+      label: Adresse
+      placeholder: 'Kleinhurden 3, 51491 Overath'
+
+    contact.street:
+      type: text
+      size: medium
+      label: Straße + Hausnr.
+      placeholder: 'Kleinhurden 3'
+
+    contact.city:
+      type: text
+      size: medium
+      label: PLZ + Ort
+      placeholder: '51491 Overath'
+
+    contact.hours:
+      type: text
+      size: medium
+      label: Öffnungszeiten
+      placeholder: '24 Stunden, 7 Tage die Woche'
+
+    contact.facebook:
+      type: text
+      size: large
+      label: Facebook-URL
+
+    contact.instagram:
+      type: text
+      size: large
+      label: Instagram-URL
+
+    contact.show_facebook:
+      type: toggle
+      label: Facebook-Icon anzeigen
+      highlight: 1
+      default: 1
+      options:
+        1: Ja
+        0: Nein
+      validate:
+        type: bool
+
+    contact.show_instagram:
+      type: toggle
+      label: Instagram-Icon anzeigen
+      highlight: 1
+      default: 1
+      options:
+        1: Ja
+        0: Nein
+      validate:
+        type: bool
+
+    contact.show_whatsapp:
+      type: toggle
+      label: WhatsApp-Icon anzeigen
+      highlight: 1
+      default: 1
+      options:
+        1: Ja
+        0: Nein
+      validate:
+        type: bool

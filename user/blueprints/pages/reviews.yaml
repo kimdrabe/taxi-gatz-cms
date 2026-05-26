@@ -1,0 +1,24 @@
+title: Bewertungen
+form:
+  fields:
+    header.reviews:
+      type: list
+      label: Bewertungen
+      fields:
+        .name:
+          type: text
+          label: Name
+        .text:
+          type: textarea
+          label: Bewertungstext
+          size: large
+        .rating:
+          type: select
+          label: Sterne
+          default: 5
+          options:
+            5: '⭐⭐⭐⭐⭐ 5'
+            4: '⭐⭐⭐⭐ 4'
+            3: '⭐⭐⭐ 3'
+            2: '⭐⭐ 2'
+            1: '⭐ 1'

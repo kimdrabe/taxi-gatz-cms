@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /cache/
+Disallow: /bin/
+Disallow: /system/
+Disallow: /user/
+
+Sitemap: https://kimdrabe.github.io/taxi-gatz/sitemap.xml

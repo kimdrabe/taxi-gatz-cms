@@ -1,0 +1,12 @@
+state: enabled
+email: admin2@taxi-gatz.de
+language: de
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+fullname: Admin
+title: null
+hashed_password: $2y$10$SS3mqiGleTnFOPqEqMB/ju6AgGvXDj1/hlEoo5OAzyHo7Y9kJdjAC
